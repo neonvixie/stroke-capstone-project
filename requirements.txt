@@ -14,7 +14,7 @@ yellowbrick==1.5 # can be removed from requirements before deployment
 Pillow==10.0.1 # can be removed from requirements before deployment
 
 # Statistics
-SciPy==1.16.2
+SciPy==1.13.1
 
 # required to run jupyter notebooks
 ipykernel==6.30.1
