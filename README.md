@@ -27,3 +27,89 @@ It contains 5110 patient records with the following attributes:
 
 The dataset includes both numerical and categorical variables and a small proportion of missing data (notably in `bmi` and `smoking_status`).
 All data is anonymised and used solely for educational and analytical purposes.
+
+## Business Requirements
+
+The objective of this project is to explore and visualize the key risk factors associated with strokes, using a dataset that includes demographic, lifestyle, and health variables.
+The dashboard aims to support both health professionals and non-technical stakeholders (e.g., public health managers, policymakers) by providing clear, evidence-based insights into:
+
+1. Which factors are most strongly associated with stroke occurrence.
+2. How these risk factors vary across demographics (age, gender, occupation, etc.).
+3. Whether basic statistical and machine learning models can predict stroke likelihood from these variables.
+4. How insights can inform awareness campaigns or early prevention strategies.
+
+These requirements are aligned with the business need to improve data-driven public health awareness and enable accessible communication of complex analytics through interactive dashboards.
+
+## Hypothesis testing
+
+### Hypothesis 1
+Individuals with higher average glucose levels are more likely to suffer a stroke.
+- Validation: Perform an statistical test comparing mean glucose levels between stroke and non-stroke groups.
+- Expected outcome: Significantly higher glucose levels (p < 0.05) among stroke patients.
+
+### Hypothesis 2
+Older individuals and those with higher BMI have a higher probability of stroke.
+- Validation: Use correlation analysis between age/BMI and stroke indicator.
+- Visualize using scatter plots and trendlines. Train a logistic regression model to estimate the effect size and importance of these variables.
+
+### Hypothesis 3
+Lifestyle factors such as smoking and work type influence stroke occurrence.
+- Validation: Perform statistical tests on categorical features (smoking status, work type). Visualize proportions with bar charts and cross-tabs. Interpret results statistically and narratively.
+
+All hypotheses will be tested in the Jupyter Notebook, with results exported and visualized in Power BI for interpretability.
+
+---
+
+## Project Plan
+* Outline the high-level steps taken for the analysis.
+* How was the data managed throughout the collection, processing, analysis and interpretation steps?
+* Why did you choose the research methodologies you used?
+
+## The rationale to map the business requirements to the Data Visualisations
+* List your business requirements and a rationale to map them to the Data Visualisations
+
+## Analysis techniques used
+* List the data analysis methods used and explain limitations or alternative approaches.
+* How did you structure the data analysis techniques. Justify your response.
+* Did the data limit you, and did you use an alternative approach to meet these challenges?
+* How did you use generative AI tools to help with ideation, design thinking and code optimisation?
+
+## Ethical considerations
+* Were there any data privacy, bias or fairness issues with the data?
+* How did you overcome any legal or societal issues?
+
+## Dashboard Design
+* List all dashboard pages and their content, either blocks of information or widgets, like buttons, checkboxes, images, or any other item that your dashboard library supports.
+* Later, during the project development, you may revisit your dashboard plan to update a given feature (for example, at the beginning of the project you were confident you would use a given plot to display an insight but subsequently you used another plot type).
+* How were data insights communicated to technical and non-technical audiences?
+* Explain how the dashboard was designed to communicate complex data insights to different audiences. 
+
+## Unfixed Bugs
+* Please mention unfixed bugs and why they were not fixed. This section should include shortcomings of the frameworks or technologies used. Although time can be a significant variable to consider, paucity of time and difficulty understanding implementation are not valid reasons to leave bugs unfixed.
+* Did you recognise gaps in your knowledge, and how did you address them?
+* If applicable, include evidence of feedback received (from peers or instructors) and how it improved your approach or understanding.
+
+## Development Roadmap
+* What challenges did you face, and what strategies were used to overcome these challenges?
+* What new skills or tools do you plan to learn next based on your project experience? 
+
+## Main Data Analysis Libraries
+* Here you should list the libraries you used in the project and provide an example(s) of how you used these libraries.
+
+
+## Credits 
+
+* In this section, you need to reference where you got your content, media and extra help from. It is common practice to use code from other repositories and tutorials, however, it is important to be very specific about these sources to avoid plagiarism. 
+* You can break the credits section up into Content and Media, depending on what you have included in your project. 
+
+### Content 
+
+- The text for the Home page was taken from Wikipedia Article A
+- Instructions on how to implement form validation on the Sign-Up page was taken from [Specific YouTube Tutorial](https://www.youtube.com/)
+- The icons in the footer were taken from [Font Awesome](https://fontawesome.com/)
+
+### Media
+
+- The photos used on the home and sign-up page are from This Open-Source site
+- The images used for the gallery page were taken from this other open-source site
+
