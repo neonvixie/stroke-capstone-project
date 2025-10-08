@@ -43,18 +43,24 @@ These requirements are aligned with the business need to improve data-driven pub
 ## Hypothesis testing
 
 ### Hypothesis 1
-Individuals with higher average glucose levels are more likely to suffer a stroke.
-- Validation: Perform an statistical test comparing mean glucose levels between stroke and non-stroke groups.
-- Expected outcome: Significantly higher glucose levels (p < 0.05) among stroke patients.
+Individuals with heart disease and hypertension are also more likely to have suffered stroke
+- Validation: Perform a chi squared test to compare these two binary values with likelihood of experiencing a stroke
+- Expected outcome: Patients with heart disease and hypertension are more likely to get a stroke
 
 ### Hypothesis 2
-Older individuals and those with higher BMI have a higher probability of stroke.
-- Validation: Use correlation analysis between age/BMI and stroke indicator.
-- Visualize using scatter plots and trendlines. Train a logistic regression model to estimate the effect size and importance of these variables.
+Individuals with higher average glucose levels and higher BMI are more likely to suffer a stroke.
+- Validation: Perform an t-test or Mann–Whitney U test comparing mean glucose levels between stroke and non-stroke groups.
+- Expected outcome: Significantly higher glucose levels (p < 0.05) among stroke patients and among patients with higher BMI.
 
 ### Hypothesis 3
-Lifestyle factors such as smoking and work type influence stroke occurrence.
-- Validation: Perform statistical tests on categorical features (smoking status, work type). Visualize proportions with bar charts and cross-tabs. Interpret results statistically and narratively.
+Older individuals have a higher probability of stroke.
+- Validation: Use correlation analysis between age and stroke indicator. Visualize using scatter plots and trendlines.
+- Expected outcome: The older the patient is the higher chance of getting a stroke they have. 
+
+### Hypothesis 3
+Smoking status influence stroke occurrence.
+- Validation: Perform statistical tests on categorical feature. Visualize proportions with bar charts and cross-tabs. Interpret results statistically and narratively.
+- Expected outcome: smoking increases stroke risk.
 
 All hypotheses will be tested in the Jupyter Notebook, with results exported and visualized in Power BI for interpretability.
 
@@ -103,6 +109,8 @@ All hypotheses will be tested in the Jupyter Notebook, with results exported and
 * You can break the credits section up into Content and Media, depending on what you have included in your project. 
 
 ### Content 
+- the definitions in the visualization_and_statistics notebook were taken from Wikipedia.
+
 
 - The text for the Home page was taken from Wikipedia Article A
 - Instructions on how to implement form validation on the Sign-Up page was taken from [Specific YouTube Tutorial](https://www.youtube.com/)
