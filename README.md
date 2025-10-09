@@ -41,25 +41,21 @@ The dashboard aims to support both health professionals and non-technical stakeh
 These requirements are aligned with the business need to improve data-driven public health awareness and enable accessible communication of complex analytics through interactive dashboards.
 
 ## Hypothesis testing
+I will split hypotheses into 3 groups: binary (hypothesis 1), numerical (hypothesis 2) and categorical (hypothesis 3), which will be further split according to variables we are testing vs stroke:
 
 ### Hypothesis 1
-Individuals with heart disease and hypertension are also more likely to have suffered stroke
+Individuals with *heart disease (1A)* and *hypertension (1B)* are also more likely to have suffered stroke
 - Validation: Perform a chi squared test to compare these two binary values with likelihood of experiencing a stroke
 - Expected outcome: Patients with heart disease and hypertension are more likely to get a stroke
 
 ### Hypothesis 2
-Individuals with higher average glucose levels and higher BMI are more likely to suffer a stroke.
+Individuals with higher average age (2A) glucose levels (2B) and higher BMI (2C) are more likely to suffer a stroke.
 - Validation: Perform an t-test or Mann–Whitney U test comparing mean glucose levels between stroke and non-stroke groups.
-- Expected outcome: Significantly higher glucose levels (p < 0.05) among stroke patients and among patients with higher BMI.
-
-### Hypothesis 3
-Older individuals have a higher probability of stroke.
-- Validation: Use correlation analysis between age and stroke indicator. Visualize using scatter plots and trendlines.
-- Expected outcome: The older the patient is the higher chance of getting a stroke they have. 
+- Expected outcome: Significantly risk of stroke for patients who have higher glucose levels, higher BMI, and patients who are older.
 
 ### Hypothesis 3
 Smoking status influence stroke occurrence.
-- Validation: Perform statistical tests on categorical feature. Visualize proportions with bar charts and cross-tabs. Interpret results statistically and narratively.
+- Validation: Perform a chi squared test of smoking status vs stroke. Visualize proportions with bar charts and cross-tabs. Interpret results statistically and narratively.
 - Expected outcome: smoking increases stroke risk.
 
 All hypotheses will be tested in the Jupyter Notebook, with results exported and visualized in Power BI for interpretability.
