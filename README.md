@@ -29,16 +29,14 @@ The dataset includes both numerical and categorical variables and a small propor
 All data is anonymized and used solely for educational and analytical purposes.
 
 ## Business Requirements
+The goal of this project is to analyze the relationship between key medical factors and the likelihood of stroke, using the Stroke Prediction Dataset as a case study.
+Due to time constraints, the analysis focuses specifically on clinical and physiological variables, excluding social or demographic ones.
 
-The objective of this project is to explore and visualize the key risk factors associated with strokes, using a dataset that includes demographic, lifestyle, and health variables.
-The dashboard aims to support both health professionals and non-technical stakeholders (e.g., public health managers, policymakers) by providing clear, evidence-based insights into:
-
-1. Which factors are most strongly associated with stroke occurrence.
-2. How these risk factors vary across demographics (age, gender, occupation, etc.).
-3. Whether basic statistical and machine learning models can predict stroke likelihood from these variables.
-4. How insights can inform awareness campaigns or early prevention strategies.
-
-These requirements are aligned with the business need to improve data-driven public health awareness and enable accessible communication of complex analytics through interactive dashboards.
+### Business Objectives
+1. Identify medical factors (age, hypertension, heart disease, glucose level, BMI, and smoking status) that are presumed to be significantly associated with stroke risk.
+2. Quantify the statistical strength of these relationships using hypothesis testing methods.
+3. Communicate the results effectively through visualizations and summaries suitable for both technical and non-technical audiences in Power BI.
+4. Use data-driven evidence to illustrate how early medical indicators could inform stroke prevention strategies.
 
 ## Hypothesis testing
 I will split hypotheses into 3 groups: binary (hypothesis 1), numerical (hypothesis 2) and categorical (hypothesis 3), which will be further split according to variables we are testing vs stroke:
@@ -86,8 +84,6 @@ Here is the explanation of what the files do:
 - `visualization_and_statistics.ipynb`: this is where the **hypothesis testing** was conducted. Contains visualization of data with seaborn and plotly, and statistical tests. 
 - `requirements.txt`: contains list of libraries required to run the project locally
 
----
-
 ## Project plan
 
 ### High-Level Steps
@@ -120,6 +116,7 @@ Here is the explanation of what the files do:
 ### Research Methodology
 A quantitative, observational research approach — analyzing patterns within a pre-existing healthcare dataset using descriptive and inferential statistics.
 
+---
 
 ## The rationale to map the business requirements to the Data Visualizations
 * List your business requirements and a rationale to map them to the Data Visualisations
