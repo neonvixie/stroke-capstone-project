@@ -142,11 +142,19 @@ A quantitative, observational research approach — analyzing patterns within a 
 * Did you recognise gaps in your knowledge, and how did you address them?
 * If applicable, include evidence of feedback received (from peers or instructors) and how it improved your approach or understanding.
 
-## Development Roadmap
-* What challenges did you face, and what strategies were used to overcome these challenges?
-* What new skills or tools do you plan to learn next based on your project experience? 
-
 ---
+
+## Development Roadmap
+### Challenges
+- Handling class imbalance (only ~5% stroke cases). This was the greatest challenge so far. Several mitigating strategies had to be deployed at different points in the project to account for this imbalance.
+- Choosing which variables to focus on for the project - I decided to focus only on medical ones and to ignore demographic factors.
+- Managing categorical encoding across multiple variable types - resolved with the help of chatGPT and some research.
+- Choosing which type of graph to use and which library (seaborn vs plotly).
+
+### Next Steps for the future
+- Experiment with additional ML models (XGBoost, SVM), and experiment with hyperparameters in the existing models. If the future model is good enough, save it.
+- Integrate automatic model retraining with updated data.
+- Create a fully functional multi-page streamlit app which includes things like dashboard and ML model that allows you to make a prediction through web interface
 
 ## Main Data Analysis Libraries
 I used the following python libraries in the project
