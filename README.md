@@ -95,28 +95,18 @@ All hypotheses will be tested in the Jupyter Notebook, with results exported and
 * What challenges did you face, and what strategies were used to overcome these challenges?
 * What new skills or tools do you plan to learn next based on your project experience? 
 
-## Main Data Analysis Libraries
-* Here you should list the libraries you used in the project and provide an example(s) of how you used these libraries.
+---
 
+## Main Data Analysis Libraries
+I used the following python libraries in the project
+- `pandas` for basic data manipulation
+- `matplotlib`, `seaborn` and `plotly` for data visualization
+- `scipy` for statistical tests
+- `scikit-learn` for machine learning preprocessing, modelling and model evaluation
 
 ## Credits 
 
-* I relied extensively on chatGPT's help in the project
-* I used the model evaluation functions (`confusion_matrix_and_report()` and `clf_performance()`) from the Code institute's LMS.
-
-* In this section, you need to reference where you got your content, media and extra help from. It is common practice to use code from other repositories and tutorials, however, it is important to be very specific about these sources to avoid plagiarism. 
-* You can break the credits section up into Content and Media, depending on what you have included in your project. 
-
-### Content 
-- the definitions in the visualization_and_statistics notebook were taken from Wikipedia.
-
-
-- The text for the Home page was taken from Wikipedia Article A
-- Instructions on how to implement form validation on the Sign-Up page was taken from [Specific YouTube Tutorial](https://www.youtube.com/)
-- The icons in the footer were taken from [Font Awesome](https://fontawesome.com/)
-
-### Media
-
-- The photos used on the home and sign-up page are from This Open-Source site
-- The images used for the gallery page were taken from this other open-source site
-
+- OpenAI's ChatGPT was used extensively in this project, especially for code snippets (some of which were later modified by me if needed)
+- The model evaluation functions (`confusion_matrix_and_report()` and `clf_performance()`) were taken from the Code institute's LMS.
+- The definitions in the visualization_and_statistics notebook were taken from Wikipedia and from chatGPT output
+- The dataset itself was taken from [Kaggle](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset)
