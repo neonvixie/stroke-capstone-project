@@ -163,8 +163,12 @@ The dashboard was designed to effectively communicate insights to both technical
 - By combining concise KPIs, intuitive charts, and plain-language interpretations, the dashboard successfully communicates complex medical and statistical insights to a diverse audience while adhering to project scope and time constraints.
 
 ## Unfixed Bugs
-- The data set is heavily imbalanced (only ~5% stroke cases) which might cause some unforeseen issues.
-- Plotly graphs in the notebooks are not visible on github and the project has to be installed locally in order to see them.
+- The data set is heavily imbalanced (only ~5% stroke cases) which might cause some unforeseen issues that I don't know about.
+
+### Other issues
+- Issues with accessibility and compatibility:
+    - Plotly graphs in the notebooks are not visible on github and the project has to be installed locally in order to see them.
+    - Power BI .pbix file has to be downloaded on a Windows computer with installed Power BI desktop in order to see it.
 - Machine learning models used are not the best quality. 
     - Logistic regression model has only an accuracy of 72% and classifies many non-stroke cases as stroke.
     - Random forest model heavily overfits the training set.
