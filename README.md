@@ -131,13 +131,36 @@ A quantitative, observational research approach — analyzing patterns within a 
 * Were there any data privacy, bias or fairness issues with the data?
 * How did you overcome any legal or societal issues?
 
-## Dashboard Design
-* List all dashboard pages and their content, either blocks of information or widgets, like buttons, checkboxes, images, or any other item that your dashboard library supports.
-* Later, during the project development, you may revisit your dashboard plan to update a given feature (for example, at the beginning of the project you were confident you would use a given plot to display an insight but subsequently you used another plot type).
-* How were data insights communicated to technical and non-technical audiences?
-* Explain how the dashboard was designed to communicate complex data insights to different audiences. 
-
 ---
+
+## Dashboard Design
+
+### Dashboard Structure
+
+The project includes a single-page Power BI dashboard titled "Medical Factors Influencing Stroke Occurrence".
+The decision to use one page was made to maintain focus, meet time constraints, and ensure that all essential insights are presented clearly and cohesively.
+
+The dashboard is composed of the following key components:
+
+| **Section / Element**                | **Content and Purpose**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Header**                           | Contains the dashboard title, project subtitle, and basic project information (author, date). Establishes context for the viewer.                                                                                                                                                                                                                                                                                                                                                                                                     |
+| **KPI Cards (Top Row)**              | Four cards summarizing key statistics: overall stroke prevalence, mean age, mean glucose level, and mean BMI. These provide a quick snapshot of the dataset and population characteristics.                                                                                                                                                                                                                                                                                                                                           |
+| **Main Visuals (Middle Row)**        | **Heart Disease & Hypertension (H1)** – Clustered bar chart comparing stroke rates for patients with and without these conditions. **Numerical Factors (H2)** – Boxplots or scatter charts showing the relationship between stroke occurrence and age, average glucose level, and BMI. **Smoking Status (H3)** – Bar or pie chart illustrating stroke proportions across smoking categories (“Never”, “Formerly”, “Smokes”, “Unknown”). Each visual directly supports one of the hypotheses tested. |
+| **Statistical Summary (Bottom Row)** | A concise table displaying results of chi-square and t/Mann–Whitney U tests, including test statistics and p-values, with short textual interpretations                                                                                                                                                                                                                                                                                            |
+| **Interactive Filter (Optional)**    | A slicer enabling users to filter and explore subgroup differences.                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| **Annotations / Text Boxes**         | Brief narrative explanations accompanying visuals to describe findings in plain language.                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+### Communication of Insights
+
+The dashboard was designed to effectively communicate insights to both technical and non-technical audiences:
+- Technical users can interpret statistical outcomes (p-values, effect direction, distributions) and explore interactivity for detailed analysis.
+- Non-technical users benefit from intuitive visuals, color-coded risk patterns, and short explanatory captions summarizing key takeaways without requiring statistical background knowledge.
+- Complex results (e.g., statistical significance) are translated into clear visual cues — such as highlighted bars or annotated labels — ensuring accessibility.
+
+### Design Rationale
+- The dashboard emphasizes clarity, interpretability, and direct linkage to the hypotheses tested.
+- A single-page layout was chosen to provide a cohesive overview, minimizing cognitive load and navigation time. Each visual element corresponds to one hypothesis group, ensuring that every chart has a defined analytical purpose.
+- By combining concise KPIs, intuitive charts, and plain-language interpretations, the dashboard successfully communicates complex medical and statistical insights to a diverse audience while adhering to project scope and time constraints.
 
 ## Unfixed Bugs
 - The data set is heavily imbalanced (only ~5% stroke cases) which might cause some unforeseen issues.
@@ -150,9 +173,7 @@ A quantitative, observational research approach — analyzing patterns within a 
 ### Reflection
 - I have some gaps in knowledge, especially with regards to these things:
     - My scikit-learn knowledge is very surface level and I don't know how to do any complex tasks without additional help,
-    - I am not proficient at generating complex visualizations (such as the ones for smoking that required me to keep the same color for the same categories in two datasets)
-
----
+    - I am not proficient at generating complex visualizations without external help (such as the ones for smoking that required me to keep the same color for the same categories in two datasets)
 
 ## Development Roadmap
 ### Challenges
@@ -174,7 +195,6 @@ I used the following python libraries in the project
 - `scikit-learn` for machine learning preprocessing, modelling and model evaluation
 
 ## Credits 
-
 - OpenAI's ChatGPT was used extensively in this project, especially for code snippets (some of which were later modified by me if needed)
 - The model evaluation functions (`confusion_matrix_and_report()` and `clf_performance()`) were taken from the Code institute's LMS.
 - The definitions in the visualization_and_statistics notebook were taken from Wikipedia and from chatGPT output
