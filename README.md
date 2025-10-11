@@ -82,13 +82,44 @@ stroke-prediction-project/
 Here is the explanation of what the files do:
 - `stroke-risk-dashboard.pbix`: Power BI file that contains the dashboard for the project
 - `data_cleaning.ipynb`: cleans the .csv data file from the `data/raw/` folder. Saves the cleaned data into the `data/cleaned/` folder.
-- `machine_learning.ipynb`: contains cleaned data preprocessing for the machine learning model, modelling and model evaluation.
-- `visualization_and_statistics.ipynb`: contains visualization of data with seaborn and plotly, and statistical tests.
+- `machine_learning.ipynb`: contains cleaned data preprocessing for the machine learning model, modelling and model evaluation. 
+- `visualization_and_statistics.ipynb`: this is where the **hypothesis testing** was conducted. Contains visualization of data with seaborn and plotly, and statistical tests. 
 - `requirements.txt`: contains list of libraries required to run the project locally
 
 ---
 
 ## Project plan
+
+### High-Level Steps
+
+1. Data Collection: Import and inspect the Kaggle dataset.
+2. Data Cleaning: 
+    - check for uniqueness (check whether arr IDs are unique)
+    - check the data types and categories
+    - standardize the data (merge categories with very few rows, rename columns and categories to match others)
+    - deal with null values (fill in BMI  missing values with the median)
+    - check the numerical data distribution and check for extreme outliers
+3. Visualize the data and test the hypotheses:
+    - Exploratory Data Analysis: Visualize distributions, correlations, and relationships.
+    - Statistical Testing: Conduct hypothesis testing (t-test, chi-square and Mann–Whitney U test).
+4. Train basic machine learning models
+    - Feature Engineering & Encoding: Prepare data for ML algorithms by encoding categorical variables and scaling numerical ones
+    - Split the data into the target Series and feature DataFrame, and further into test and train sets
+    - Machine Learning: Train classification models (Logistic Regression, Random Forest).
+    - Evaluate the models with confusion matrix and classification reports for both test and train sets
+5. Dashboard Development: Build a Power BI dashboard with interactive visuals.
+6. Documentation & Reflection: Summarize findings, limitations, and ethical considerations.
+
+### Data Management Practices
+
+- Use Git for version control.
+- Cleaned data stored in structured .csv format.
+- Code documented with Markdown, docstrings and comments.
+- Transparency ensured through clear workflow comments.
+
+### Research Methodology
+A quantitative, observational research approach — analyzing patterns within a pre-existing healthcare dataset using descriptive and inferential statistics.
+
 
 ## The rationale to map the business requirements to the Data Visualizations
 * List your business requirements and a rationale to map them to the Data Visualisations
