@@ -137,10 +137,20 @@ A quantitative, observational research approach — analyzing patterns within a 
 * How were data insights communicated to technical and non-technical audiences?
 * Explain how the dashboard was designed to communicate complex data insights to different audiences. 
 
+---
+
 ## Unfixed Bugs
-* Please mention unfixed bugs and why they were not fixed. This section should include shortcomings of the frameworks or technologies used. Although time can be a significant variable to consider, paucity of time and difficulty understanding implementation are not valid reasons to leave bugs unfixed.
-* Did you recognise gaps in your knowledge, and how did you address them?
-* If applicable, include evidence of feedback received (from peers or instructors) and how it improved your approach or understanding.
+- The data set is heavily imbalanced (only ~5% stroke cases) which might cause some unforeseen issues.
+- Plotly graphs in the notebooks are not visible on github and the project has to be installed locally in order to see them.
+- Machine learning models used are not the best quality. 
+    - Logistic regression model has only an accuracy of 72% and classifies many non-stroke cases as stroke.
+    - Random forest model heavily overfits the training set.
+- Smoking status data does not provide any definite conclusions due to large amount of missing values.
+
+### Reflection
+- I have some gaps in knowledge, especially with regards to these things:
+    - My scikit-learn knowledge is very surface level and I don't know how to do any complex tasks without additional help,
+    - I am not proficient at generating complex visualizations (such as the ones for smoking that required me to keep the same color for the same categories in two datasets)
 
 ---
 
