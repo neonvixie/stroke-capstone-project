@@ -127,11 +127,13 @@ A quantitative, observational research approach — analyzing patterns within a 
 * Did the data limit you, and did you use an alternative approach to meet these challenges?
 * How did you use generative AI tools to help with ideation, design thinking and code optimisation?
 
-## Ethical considerations
-* Were there any data privacy, bias or fairness issues with the data?
-* How did you overcome any legal or societal issues?
-
 ---
+
+## Ethical considerations
+- Privacy: Dataset is anonymized and used only for educational purposes. It's impossible tom find who the original data refers to because demographic factors are non-specific,
+- Bias: There data is overall imbalanced in terms of stroke vs no stroke patients. There is also significant gender imbalance, with significantly more people marked "Female" than the ones labeled "Male", and with only one person labeled "Other" out of 5110 people (whose data had to be merged with the majority group for the purpose of data analysis during the data cleaning process to reduce statistical noise)
+- Fairness: No sensitive personal identifiers used; results interpreted cautiously.
+- Legal: Compliant with GDPR principles for anonymized data handling.
 
 ## Dashboard Design
 
