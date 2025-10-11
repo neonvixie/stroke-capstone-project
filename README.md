@@ -1,7 +1,7 @@
 # Stroke data analysis capstone project
 Stroke data analysis project is a comprehensive data analysis and machine learning initiative designed to identify factors associated with stroke occurrence based on patient health and lifestyle attributes.
-The project applies statistical analysis, machine learning, and data visualisation techniques to derive insights from healthcare data, with the end goal of improving early stroke risk identification.
-The analysis is performed in Jupyter Notebooks, and insights are summarised and visualised interactively in a Power BI dashboard for both technical and non-technical audiences.
+The project applies statistical analysis, machine learning, and data visualization techniques to derive insights from healthcare data, with the end goal of improving early stroke risk identification.
+The analysis is performed in Jupyter Notebooks, and insights are summarized and visualized interactively in a Power BI dashboard for both technical and non-technical audiences.
 
 ## Dataset Content
 
@@ -26,7 +26,7 @@ It contains 5110 patient records with the following attributes:
     - `stroke` (**1** = stroke occurred, **0** = no stroke)
 
 The dataset includes both numerical and categorical variables and a small proportion of missing data (notably in `bmi` and `smoking_status`).
-All data is anonymised and used solely for educational and analytical purposes.
+All data is anonymized and used solely for educational and analytical purposes.
 
 ## Business Requirements
 
@@ -60,14 +60,37 @@ Smoking status influence stroke occurrence.
 
 All hypotheses will be tested in the Jupyter Notebook, with results exported and visualized in Power BI for interpretability.
 
+## Project Structure
+**Python version 12.10** was used for this project.Here is the structure of the project:
+
+```
+stroke-prediction-project/
+├─ dashboard/
+│  └─ stroke-risk-dashboard.pbix
+├─ data/
+│  ├─ raw/ (contains original CSV)
+│  └─ cleaned/ (contains cleaned CSV)
+├─ notebooks/
+│  ├─ data_cleaning.ipynb
+│  ├─ machine_learning.ipynb
+│  └─ visualization_and_statistics.ipynb
+├─ requirements.txt
+├─ .gitignore
+└─ README.md
+```
+
+Here is the explanation of what the files do:
+- `stroke-risk-dashboard.pbix`: Power BI file that contains the dashboard for the project
+- `data_cleaning.ipynb`: cleans the .csv data file from the `data/raw/` folder. Saves the cleaned data into the `data/cleaned/` folder.
+- `machine_learning.ipynb`: contains cleaned data preprocessing for the machine learning model, modelling and model evaluation.
+- `visualization_and_statistics.ipynb`: contains visualization of data with seaborn and plotly, and statistical tests.
+- `requirements.txt`: contains list of libraries required to run the project locally
+
 ---
 
-## Project Plan
-* Outline the high-level steps taken for the analysis.
-* How was the data managed throughout the collection, processing, analysis and interpretation steps?
-* Why did you choose the research methodologies you used?
+## Project plan
 
-## The rationale to map the business requirements to the Data Visualisations
+## The rationale to map the business requirements to the Data Visualizations
 * List your business requirements and a rationale to map them to the Data Visualisations
 
 ## Analysis techniques used
