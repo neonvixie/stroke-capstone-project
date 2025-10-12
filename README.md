@@ -205,7 +205,7 @@ I used the following python libraries in the project
 - `scikit-learn` for machine learning preprocessing, modelling and model evaluation
 
 ## Credits 
-- OpenAI's ChatGPT was used extensively in this project, especially for code snippets (some of which were later modified by me if needed)
+- OpenAI's ChatGPT was used extensively in this project, especially for code snippets (some of which were later modified by me if needed). Also DeepSeek helped me greatly with Power BI DAX.
 - The model evaluation functions (`confusion_matrix_and_report()` and `clf_performance()`) were taken from the Code institute's LMS.
 - The definitions in the visualization_and_statistics notebook were taken from Wikipedia and from chatGPT output
 - The dataset itself was taken from [Kaggle](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset)
