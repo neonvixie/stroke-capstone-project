@@ -1,0 +1,7 @@
+Variable,Test,Statistic,p-value,Conclusion
+heart_disease,Chi-squared,90.25956125843324,2.0887845685229236e-21,Significant
+hypertension,Chi-squared,81.6053682482931,1.661621901511823e-19,Significant
+age,Mann–Whitney U,200263.5,3.726634665900011e-71,Significant
+avg_glucose_level,Mann–Whitney U,471239.0,3.6403672710893236e-09,Significant
+bmi,t-test,-3.329087262168958,3.6403672710893236e-09,Significant
+Smokes vs Never_smoked,chi-squared,0.27009813393464693,0.6032659508290703,Not Significant
