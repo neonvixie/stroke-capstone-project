@@ -156,10 +156,13 @@ A quantitative, observational research approach — analyzing patterns within a 
 ## Ethical considerations
 **Privacy:**
 - The dataset used in this project is fully anonymized and intended solely for educational purposes. It contains no personally identifiable information, and demographic attributes (such as age and gender) are generalized enough that it is impossible to trace data back to individual subjects.
+
 **Bias:**
 - The data is imbalanced, with significantly fewer stroke cases compared to non-stroke cases. There is also gender imbalance, as the dataset contains more individuals labeled “Female” than “Male,” and only one instance labeled “Other.” The latter was merged with the majority group (“Female”) during data cleaning to minimize statistical noise. All analyses and interpretations account for these limitations.
+
 **Fairness:**
 - No sensitive personal identifiers are included, and findings are interpreted cautiously to avoid overgeneralization or biased conclusions about any demographic group.
+
 **Legal:**
 - The project complies with GDPR principles for anonymized data handling, ensuring responsible and ethical use of data within an educational and non-commercial context.
 
@@ -229,7 +232,7 @@ I used the following python libraries in the project
 - `scikit-learn` for machine learning preprocessing, modelling and model evaluation
 
 ## Credits 
-- OpenAI's ChatGPT was used extensively in this project, especially for code snippets (some of which were later modified by me if needed). Also DeepSeek helped me greatly with Power BI DAX.
+- OpenAI's ChatGPT was used extensively in this project, especially for code snippets (some of which were later modified by me if needed) and in composing this README file. Also DeepSeek helped me greatly with Power BI DAX.
 - The model evaluation functions (`confusion_matrix_and_report()` and `clf_performance()`) were taken from the Code institute's LMS.
 - The definitions in the visualization_and_statistics notebook were taken from Wikipedia and from chatGPT output
 - The dataset itself was taken from [Kaggle](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset)
