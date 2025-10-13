@@ -52,7 +52,7 @@ Individuals with *higher average age (2A)*, *glucose levels (2B)* and *higher BM
 - Expected outcome: Significantly risk of stroke for patients who have higher glucose levels, higher BMI, and patients who are older.
 
 ### Hypothesis 3
-*Smoking status* influence stroke occurrence.
+*Smoking status* influences stroke occurrence.
 - Validation: Perform a chi squared test of smoking status vs stroke. Visualize proportions with bar charts and cross-tabs. Interpret results statistically and narratively.
 - Expected outcome: smoking increases stroke risk.
 
