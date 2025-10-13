@@ -47,12 +47,12 @@ Individuals with *heart disease (1A)* and *hypertension (1B)* are also more like
 - Expected outcome: Patients with heart disease and hypertension are more likely to get a stroke
 
 ### Hypothesis 2
-Individuals with higher average age (2A) glucose levels (2B) and higher BMI (2C) are more likely to suffer a stroke.
+Individuals with *higher average age (2A)*, *glucose levels (2B)* and *higher BMI (2C)* are more likely to suffer a stroke.
 - Validation: Perform an t-test or Mann–Whitney U test comparing mean glucose levels between stroke and non-stroke groups.
 - Expected outcome: Significantly risk of stroke for patients who have higher glucose levels, higher BMI, and patients who are older.
 
 ### Hypothesis 3
-Smoking status influence stroke occurrence.
+*Smoking status* influence stroke occurrence.
 - Validation: Perform a chi squared test of smoking status vs stroke. Visualize proportions with bar charts and cross-tabs. Interpret results statistically and narratively.
 - Expected outcome: smoking increases stroke risk.
 
