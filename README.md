@@ -116,10 +116,15 @@ Here is the explanation of what the files do:
 ### Research Methodology
 A quantitative, observational research approach — analyzing patterns within a pre-existing healthcare dataset using descriptive and inferential statistics.
 
----
-
 ## The rationale to map the business requirements to the Data Visualizations
-* List your business requirements and a rationale to map them to the Data Visualisations
+| Business Requirement | Visualization |
+| ------------------------------------------- | ----------------------------------------------- |
+| Identify key stroke risk factors | KPI cards |
+| Show heart disease and hypertension influence on stroke | Bar chart adjusted for percentage of the stroke |
+| Compare age, glucose levels and BMI distributions for stroke vs no stroke | Histograms, KDE plots, violin plots (notebook), histograms (dashboard) |
+| Influence of smoking on the stroke | Separate pie charts for stroke vs no stroke |
+| Quantification of relationships through statistical testing | Summary table for statistical tests |
+| Communicate insights to non-technical users | Text-based summaries and color-coded visuals   |
 
 ## Analysis techniques used
 * List the data analysis methods used and explain limitations or alternative approaches.
@@ -127,7 +132,25 @@ A quantitative, observational research approach — analyzing patterns within a 
 * Did the data limit you, and did you use an alternative approach to meet these challenges?
 * How did you use generative AI tools to help with ideation, design thinking and code optimisation?
 
----
+**Techniques & Tools:**
+- EDA: Descriptive statistics, visualizations
+- Statistical Tests: T-test, chi-square test, Mann–Whitney U test
+- ML Techniques: Logistic Regression, Random Forest Classifier
+- Feature Engineering: Label encoding and scaling
+
+**Visualisation:** Seaborn, Matplotlib, Plotly (interactive dashboard)
+
+**Limitations / Alternatives:**
+- Dataset imbalance (few stroke cases) — can be mitigated by `class_weight` in ML models and in data analysis calculating percentages and filtering
+- “Unknown” smoking data reduced interpretability — can be handled by filtering unknowns, however it will reduce data accuracy
+- Could extend analysis with larger datasets or real-world clinical data.
+
+**Generative AI Contribution:**
+
+- Used AI-assisted ideation (ChatGPT) for:
+    - Structuring analysis
+    - Code optimization.
+    - Drafting hypothesis testing logic.
 
 ## Ethical considerations
 **Privacy:**
