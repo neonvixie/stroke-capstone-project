@@ -177,7 +177,7 @@ The dashboard is composed of the following key components:
 | **Header (top left)**                | Contains the dashboard title, project subtitle, and basic project information (author, date). Establishes context for the viewer.  |
 | **KPI Cards (top row)**              | Four cards summarizing key statistics: overall stroke prevalence, mean age, mean glucose level, and mean BMI. These provide a quick snapshot of the dataset and population characteristics. |
 | **Main Visuals**                     | **Heart Disease & Hypertension (H1)** – Clustered bar chart comparing stroke rates for patients with and without these conditions. **Numerical Factors (H2)** – Histograms showing the relationship between stroke occurrence and age, average glucose level, and BMI. **Smoking Status (H3)** – Pie chart illustrating stroke proportions across smoking categories (“Never_smoked”, “Formerly_smoked”, “Smokes”, “Unknown”). Each visual directly supports one of the hypotheses tested. |
-| **Statistical Summary (bottom center)** | A concise table displaying results of chi-square and t/Mann–Whitney U tests, including test statistics and p-values, with short textual interpretations |
+| **Statistical Summary (bottom right)** | A concise table displaying results of chi-square and t/Mann–Whitney U tests, including test statistics and p-values, with short textual interpretations |
 | **Interactive Filter (filters tab)** | Expandable filter tab that allows you to filter for demographic factors (gender, ever_married, residence_type, work_type) |
 
 ### Communication of Insights
