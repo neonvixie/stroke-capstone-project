@@ -59,7 +59,7 @@ Smoking status influence stroke occurrence.
 All hypotheses will be tested in the Jupyter Notebook, with results exported and visualized in Power BI for interpretability.
 
 ## Project Structure
-**Python version 12.10** was used for this project.Here is the structure of the project:
+**Python version 12.10** was used for this project. Here is the structure of the project:
 
 ```
 stroke-prediction-project/
