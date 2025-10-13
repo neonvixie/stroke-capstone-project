@@ -67,7 +67,8 @@ stroke-prediction-project/
 │  └─ stroke-risk-dashboard.pbix
 ├─ data/
 │  ├─ raw/ (contains original CSV)
-│  └─ cleaned/ (contains cleaned CSV)
+│  ├─ cleaned/ (contains cleaned CSV)
+│  └─ summaries/ (contains summary stat test table)
 ├─ notebooks/
 │  ├─ data_cleaning.ipynb
 │  ├─ machine_learning.ipynb
